@@ -1,0 +1,2473 @@
+[
+  {
+    "id": "17b24073",
+    "name": "Audi 80",
+    "make": "Audi",
+    "model": "A8",
+    "year": 1996,
+    "fuel_type": "petrol",
+    "transmission": "AT",
+    "engine_volume": 3.7,
+    "mileage": 150000,
+    "catalog_key": "audi_a8_d2_37_akc_at",
+    "config_label": "3.7 V8 (AKC), АКПП",
+    "engine_code": "AKC",
+    "engine_name": "3.7 V8 бензин",
+    "original_engine_code": "AKC",
+    "original_engine_name": "3.7 V8 бензин",
+    "swap_engine_code": "",
+    "swap_engine_name": "",
+    "common_issues": [
+      "Обрыв ремня ГРМ — гнёт клапаны. Строго каждые 90–120 тыс. км.",
+      "Утечки из теплообменника АКПП.",
+      "Стук коленвала после 300 тыс. км."
+    ],
+    "parts": [
+      {
+        "category": "Двигатель",
+        "name": "Ремень ГРМ",
+        "factory_oem": "ContiTech CT1003",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Натяжитель ремня ГРМ",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Ролик ремня ГРМ",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Цепь ГРМ",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 200000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Свечи зажигания",
+        "factory_oem": "—",
+        "factory_spec": "8 шт.",
+        "current_spec": "",
+        "interval_km": 30000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "8 шт.",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          },
+          {
+            "date": "",
+            "mileage_at_replacement": 150000,
+            "quality": "premium",
+            "spec": "NGK",
+            "description": "",
+            "is_factory": false
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Катушки зажигания",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          },
+          {
+            "date": "",
+            "mileage_at_replacement": 150000,
+            "quality": "premium",
+            "spec": "Bosch",
+            "description": "",
+            "is_factory": false
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Форсунки",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Топливный насос",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          },
+          {
+            "date": "",
+            "mileage_at_replacement": 150000,
+            "quality": "premium",
+            "spec": "Bosch",
+            "description": "",
+            "is_factory": false
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Прокладка клапанной крышки",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Прокладка ГБЦ",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Сальник коленвала передний",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Сальник коленвала задний",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Масляный фильтр",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 10000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Воздушный фильтр",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 30000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Топливный фильтр",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 30000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          },
+          {
+            "date": "",
+            "mileage_at_replacement": 150000,
+            "quality": "normal",
+            "spec": "RTS",
+            "description": "",
+            "is_factory": false
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Салонный фильтр",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 30000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Моторное масло",
+        "factory_oem": "—",
+        "factory_spec": "5W-40, 7 л",
+        "current_spec": "",
+        "interval_km": 10000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "5W-40, 7 л",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          },
+          {
+            "date": "",
+            "mileage_at_replacement": 150000,
+            "quality": "premium",
+            "spec": "5W-40, 7 л",
+            "description": "CAstrol",
+            "is_factory": false
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Ремень навесного оборудования",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Передние тормозные колодки",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 30000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Задние тормозные колодки",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 40000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Передние тормозные диски",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Задние тормозные диски",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 80000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Передние суппорты",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Задние суппорты",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Главный тормозной цилиндр",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Тормозные шланги",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Тормозная жидкость",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Датчик ABS передний",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Датчик ABS задний",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Передние амортизаторы",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 100000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Задние амортизаторы",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 100000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Передние пружины",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Задние пружины",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Передние опоры амортизаторов",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Шаровые опоры",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 100000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Передние рычаги",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 120000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Сайлентблоки передних рычагов",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 100000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Сайлентблоки задней балки",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 120000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Стойки стабилизатора",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Втулки стабилизатора",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Рулевые тяги",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 100000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Рулевые наконечники",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 80000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Пыльники рулевых тяг",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Передние ступичные подшипники",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Задние ступичные подшипники",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Опоры двигателя",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Опоры КПП",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Рулевая рейка",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Трансмиссия",
+        "name": "ATF (масло АКПП)",
+        "factory_oem": "—",
+        "factory_spec": "ZF LifeguardFluid 5, 10 л",
+        "current_spec": "",
+        "interval_km": 80000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "ZF LifeguardFluid 5, 10 л",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Трансмиссия",
+        "name": "Фильтр АКПП",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 80000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Трансмиссия",
+        "name": "Наружные ШРУСы",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          },
+          {
+            "date": "2009",
+            "mileage_at_replacement": 150000,
+            "quality": "premium",
+            "spec": "SKF",
+            "description": "",
+            "is_factory": false
+          }
+        ]
+      },
+      {
+        "category": "Трансмиссия",
+        "name": "Внутренние ШРУСы",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          },
+          {
+            "date": "",
+            "mileage_at_replacement": 150000,
+            "quality": "premium",
+            "spec": "SKF",
+            "description": "",
+            "is_factory": false
+          }
+        ]
+      },
+      {
+        "category": "Трансмиссия",
+        "name": "Пыльники ШРУСов",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          },
+          {
+            "date": "",
+            "mileage_at_replacement": 150000,
+            "quality": "premium",
+            "spec": "SKF",
+            "description": "",
+            "is_factory": false
+          }
+        ]
+      },
+      {
+        "category": "Трансмиссия",
+        "name": "Дифференциал (масло)",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Электрика",
+        "name": "Аккумулятор",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          },
+          {
+            "date": "",
+            "mileage_at_replacement": 150000,
+            "quality": "budget",
+            "spec": "ЗУБР",
+            "description": "",
+            "is_factory": false
+          }
+        ]
+      },
+      {
+        "category": "Электрика",
+        "name": "Стартер",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Электрика",
+        "name": "Генератор",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Электрика",
+        "name": "Ремень генератора",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          },
+          {
+            "date": "",
+            "mileage_at_replacement": 150000,
+            "quality": "premium",
+            "spec": "BERU",
+            "description": "",
+            "is_factory": false
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Термостат",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Радиатор охлаждения",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Радиатор печки",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Патрубки охлаждения",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Водяная помпа",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 120000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Расширительный бачок",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Антифриз",
+        "factory_oem": "—",
+        "factory_spec": "G12, 10 л",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "1996",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "G12, 10 л",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "d9a7a477",
+    "name": "Bumer",
+    "make": "BMW",
+    "model": "X5",
+    "year": 2000,
+    "fuel_type": "petrol",
+    "transmission": "AT",
+    "engine_volume": 3.0,
+    "mileage": 150000,
+    "catalog_key": "bmw_x5_e53_30_m54_at",
+    "config_label": "3.0i (M54), АКПП",
+    "engine_code": "M54",
+    "engine_name": "3.0 бензин",
+    "original_engine_code": "M54",
+    "original_engine_name": "3.0 бензин",
+    "swap_engine_code": "",
+    "swap_engine_name": "",
+    "common_issues": [
+      "Расход масла, течи.",
+      "Проблемы с VANOS."
+    ],
+    "parts": [
+      {
+        "category": "Двигатель",
+        "name": "Ремень ГРМ",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Натяжитель ремня ГРМ",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Ролик ремня ГРМ",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Цепь ГРМ",
+        "factory_oem": "INA 553 0186 10",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 200000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Свечи зажигания",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 30000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Катушки зажигания",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Форсунки",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Топливный насос",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Прокладка клапанной крышки",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Прокладка ГБЦ",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Сальник коленвала передний",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Сальник коленвала задний",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Масляный фильтр",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 10000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Воздушный фильтр",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 30000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Топливный фильтр",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 30000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Салонный фильтр",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 30000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Моторное масло",
+        "factory_oem": "—",
+        "factory_spec": "5W-40, 6.5 л",
+        "current_spec": "",
+        "interval_km": 10000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "5W-40, 6.5 л",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Двигатель",
+        "name": "Ремень навесного оборудования",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Передние тормозные колодки",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 30000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Задние тормозные колодки",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 40000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Передние тормозные диски",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Задние тормозные диски",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 80000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Передние суппорты",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Задние суппорты",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Главный тормозной цилиндр",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Тормозные шланги",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Тормозная жидкость",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Датчик ABS передний",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Тормозная система",
+        "name": "Датчик ABS задний",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Передние амортизаторы",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 100000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Задние амортизаторы",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 100000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Передние пружины",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Задние пружины",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Передние опоры амортизаторов",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Шаровые опоры",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 100000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Передние рычаги",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 120000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Сайлентблоки передних рычагов",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 100000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Сайлентблоки задней балки",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 120000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Стойки стабилизатора",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Втулки стабилизатора",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Рулевые тяги",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 100000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Рулевые наконечники",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 80000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Пыльники рулевых тяг",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Передние ступичные подшипники",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Задние ступичные подшипники",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Опоры двигателя",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Опоры КПП",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Подвеска",
+        "name": "Рулевая рейка",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Трансмиссия",
+        "name": "ATF (масло АКПП)",
+        "factory_oem": "—",
+        "factory_spec": "ZF LifeguardFluid 5, 9 л",
+        "current_spec": "",
+        "interval_km": 80000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "ZF LifeguardFluid 5, 9 л",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Трансмиссия",
+        "name": "Фильтр АКПП",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 80000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Трансмиссия",
+        "name": "Наружные ШРУСы",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Трансмиссия",
+        "name": "Внутренние ШРУСы",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Трансмиссия",
+        "name": "Пыльники ШРУСов",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Трансмиссия",
+        "name": "Дифференциал (масло)",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Электрика",
+        "name": "Аккумулятор",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Электрика",
+        "name": "Стартер",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Электрика",
+        "name": "Генератор",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Электрика",
+        "name": "Ремень генератора",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Термостат",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Радиатор охлаждения",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Радиатор печки",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Патрубки охлаждения",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Водяная помпа",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": 120000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Расширительный бачок",
+        "factory_oem": "—",
+        "factory_spec": "",
+        "current_spec": "",
+        "interval_km": null,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      },
+      {
+        "category": "Охлаждение",
+        "name": "Антифриз",
+        "factory_oem": "—",
+        "factory_spec": "G48 (синий), 11 л",
+        "current_spec": "",
+        "interval_km": 60000,
+        "replacements": [
+          {
+            "date": "2000",
+            "mileage_at_replacement": 0,
+            "quality": "factory",
+            "spec": "G48 (синий), 11 л",
+            "description": "Установлено на заводе",
+            "is_factory": true
+          }
+        ]
+      }
+    ]
+  }
+]
